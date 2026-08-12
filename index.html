@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IJCP Group</title>
+</head>
+<style>
+    body {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+        width: 100%;
+        
+    }
+
+    .image_banner {
+        background: url('./ijcp-des.png');
+        width: 100%;
+        /* position: relative; */
+        min-height: 80vh;
+        /* background: linear-gradient(135deg, #000000 0%, #64748b 50%, #6b7280 100%); */
+        color: white;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        padding-top: 120px;
+        padding-bottom: 80px;
+
+    }
+
+    @media (max-width: 768px) {
+        .image_banner {
+            background: url('./ijcp-mobile.png') center / cover no-repeat;
+            /* background: url('./ijcp-mobile.png'); */
+        }
+    }
+    @media (max-width: 345px) {
+        .image_banner {
+            background: url('./ijcp-mini-phone.png') center / cover no-repeat;
+            padding-top: 0px;
+            /* background: url('./ijcp-mobile.png'); */
+        }
+    }
+</style>
+
+<body>
+    <div class="image_banner">
+        <!-- <img src="ijcp-Clinical Research & Operations.png" alt="ijcp-Clinical Research & Operations"> -->
+    </div>
+</body>
+
+</html>
